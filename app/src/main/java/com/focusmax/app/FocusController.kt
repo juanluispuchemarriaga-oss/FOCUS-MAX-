@@ -170,17 +170,19 @@ class FocusController(context: Context) {
     }
 
     private fun focusPolicy(): NotificationManager.Policy {
-        val p = NotificationManager.Policy
+        val conversations =
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R)
+                NotificationManager.Policy.CONVERSATION_SENDERS_NONE
+            else 0
         return buildPolicy(
-            categories = p.PRIORITY_CATEGORY_ALARMS or
-                p.PRIORITY_CATEGORY_MEDIA or
-                p.PRIORITY_CATEGORY_CALLS or
-                p.PRIORITY_CATEGORY_REPEAT_CALLERS,
-            calls = p.PRIORITY_SENDERS_STARRED,
-            messages = p.PRIORITY_SENDERS_STARRED,
-            effects = p.SUPPRESSED_EFFECT_PEEK,
-            conversations = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R)
-                p.CONVERSATION_SENDERS_NONE else 0
+            categories = NotificationManager.Policy.PRIORITY_CATEGORY_ALARMS or
+                NotificationManager.Policy.PRIORITY_CATEGORY_MEDIA or
+                NotificationManager.Policy.PRIORITY_CATEGORY_CALLS or
+                NotificationManager.Policy.PRIORITY_CATEGORY_REPEAT_CALLERS,
+            calls = NotificationManager.Policy.PRIORITY_SENDERS_STARRED,
+            messages = NotificationManager.Policy.PRIORITY_SENDERS_STARRED,
+            effects = NotificationManager.Policy.SUPPRESSED_EFFECT_PEEK,
+            conversations = conversations
         )
     }
 
