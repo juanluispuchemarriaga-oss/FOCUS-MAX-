@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FOCUS MAX</string>
+
+    <string name="status_off">ESTADO: INACTIVO</string>
+    <string name="status_on">ESTADO: CONCENTRACIÓN MÁXIMA</string>
+    <string name="btn_on">ACTIVAR</string>
+    <string name="btn_off">DESACTIVAR</string>
+
+    <string name="app_none">APP: ninguna · toca para elegir</string>
+    <string name="app_selected">APP: %1$s · toca para cambiar</string>
+    <string name="pick_title">Elegir aplicación o juego</string>
+    <string name="pick_none">Ninguna</string>
+    <string name="pick_empty">No se pudo obtener la lista de aplicaciones. En MIUI, permite el acceso a la lista de apps instaladas en los permisos de FOCUS MAX.</string>
+
+    <string name="dnd_title">Permiso necesario</string>
+    <string name="dnd_message">FOCUS MAX necesita acceso a No molestar para silenciar las interrupciones. Se abrirá la pantalla oficial de Android: busca FOCUS MAX, actívalo y vuelve a la app para pulsar ACTIVAR.</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="screen_title">Pantalla encendida (opcional)</string>
+    <string name="screen_message">Android solo permite mantener la pantalla encendida desde otra app ampliando el tiempo de espera del sistema. Para ello necesita el permiso «Modificar ajustes del sistema». Solo se usa para poner 30 minutos mientras FOCUS MAX esté activo y se restaura al desactivar. Si no lo concedes, FOCUS MAX funciona igual.</string>
+    <string name="grant">Conceder</string>
+    <string name="not_now">Ahora no</string>
+
+    <string name="msg_external_change">FOCUS MAX se desactivó: el modo No molestar fue cambiado fuera de la app.</string>
+    <string name="msg_activation_failed">No se pudo activar No molestar. Revisa el permiso de acceso.</string>
+    <string name="msg_restore_incomplete">No se pudo restaurar todo automáticamente (permiso revocado). Revisa No molestar y el tiempo de pantalla en Ajustes.</string>
+    <string name="msg_app_missing">La aplicación seleccionada ya no está disponible.</string>
+    <string name="msg_app_failed">No se pudo abrir la aplicación seleccionada.</string>
+    <string name="msg_settings_unavailable">No se pudo abrir la pantalla de ajustes. Ábrela manualmente desde Ajustes del sistema.</string>
+</resources>
